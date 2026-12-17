@@ -3,7 +3,7 @@ import sbt.*
 object AppDependencies {
   import play.sbt.PlayImport.*
 
-  private val bootstrapPlayVersion = "10.9.0"
+  private val bootstrapPlayVersion = "10.10.0"
   private val hmrcMongoVersion     = "2.14.0"
 
   val compile: Seq[ModuleID] = Seq(
